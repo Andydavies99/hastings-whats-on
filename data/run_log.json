@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:04:26Z",
+  "generated_at": "2026-12-18T21:07:33Z",
   "sources": {
     "regulars": {
       "status": "ok",
@@ -10,49 +10,53 @@
       "status": "ok",
       "found": 250,
       "kept": 250,
-      "seconds": 34.4
+      "seconds": 34.3
     },
     "hip": {
       "status": "ok",
       "found": 523,
       "kept": 512,
-      "seconds": 10.7
+      "seconds": 20.8
     },
     "flyer": {
       "status": "ok",
       "found": 193,
       "kept": 187,
-      "seconds": 5.1
+      "seconds": 5.3
     },
     "visit1066": {
       "status": "ok",
       "found": 31,
       "kept": 31,
-      "seconds": 13.5
+      "seconds": 13.8
     },
     "salt-guide": {
-      "status": "ok",
-      "found": 28,
-      "kept": 26,
+      "status": "error",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://saltguide.substack.com/feed",
+      "found": 0,
+      "kept": 0,
+      "reused_from_last_run": 18,
       "seconds": 1.1
     },
     "eventbrite": {
-      "status": "ok",
-      "found": 15,
-      "kept": 15,
-      "seconds": 7.4
+      "status": "error",
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.co.uk/d/united-kingdom--hastings/events/",
+      "found": 0,
+      "kept": 0,
+      "reused_from_last_run": 10,
+      "seconds": 1.0
     },
     "meetup": {
       "status": "ok",
       "found": 4,
       "kept": 4,
-      "seconds": 5.3
+      "seconds": 5.5
     },
     "skiddle": {
       "status": "ok",
       "found": 32,
       "kept": 1,
-      "seconds": 1.1
+      "seconds": 1.5
     },
     "allevents": {
       "status": "ok",
@@ -62,15 +66,15 @@
     }
   },
   "categorised_by": {
-    "rules": 1017,
+    "rules": 977,
     "claude": 0,
-    "fallback": 56
+    "fallback": 55
   },
-  "duplicates_merged": 144,
+  "duplicates_merged": 128,
   "cinema_screenings_dropped": 36,
-  "published": 924,
+  "published": 926,
   "per_day": {
-    "2026-12-18": 47,
+    "2026-12-18": 49,
     "2026-12-19": 58,
     "2026-12-20": 44,
     "2026-12-21": 62,
@@ -102,12 +106,12 @@
     "making": 43,
     "theatre": 43,
     "hills-walking": 39,
-    "pub-quiz": 32,
+    "pub-quiz": 34,
     "electronic": 27,
     "running": 26,
     "writing": 16,
     "volunteering": 9,
-    "comedy": 8,
+    "comedy": 7,
     "ideas": 4,
     "book-clubs": 1
   }

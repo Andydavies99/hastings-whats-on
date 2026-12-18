@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:04:26Z",
+ "generated_at": "2026-12-18T21:07:33Z",
  "window_start": "2026-12-18",
  "window_end": "2026-12-31",
  "categories": {
@@ -492,6 +492,23 @@
    "verified": false
   },
   {
+   "id": "d90dd81cde396cbdcb8c311d77d89353c108878a",
+   "title": "Sounds Familiar Music Quiz - Christmas Party Hastings",
+   "start": "2026-12-18T18:30:00",
+   "end": "2026-12-18T23:00:00",
+   "venue": "Blackbox",
+   "area": "Hastings",
+   "categories": [
+    "pub-quiz",
+    "family-festive"
+   ],
+   "price": null,
+   "url": "https://allevents.in/hastings/sounds-familiar-music-quiz-christmas-party-hastings/3600030629159344",
+   "source": "allevents",
+   "recurring": false,
+   "verified": true
+  },
+  {
    "id": "9036773b334bceb7be3945accb31522459f56dc2",
    "title": "Sounds Familiar Music Quiz - Hastings",
    "start": "2026-12-18T18:30:00",
@@ -569,9 +586,25 @@
     "live-music",
     "theatre"
    ],
-   "price": "£31.50",
+   "price": null,
    "url": "https://www.hastingsindependentpress.co.uk/listings/",
    "source": "hip",
+   "recurring": false,
+   "verified": true
+  },
+  {
+   "id": "d24e9f298ace020ad0d54db047c820f8d49ae373",
+   "title": "Sounds Familiar Music Quiz",
+   "start": "2026-12-18T19:30:00",
+   "end": "2026-12-18T23:00:00",
+   "venue": "Blackbox",
+   "area": "Hastings",
+   "categories": [
+    "pub-quiz"
+   ],
+   "price": null,
+   "url": "https://allevents.in/hastings/sounds-familiar-music-quiz/300042793602",
+   "source": "allevents",
    "recurring": false,
    "verified": true
   },
@@ -583,8 +616,7 @@
    "venue": "Henry Ward Hall",
    "area": "Hastings",
    "categories": [
-    "live-music",
-    "comedy"
+    "live-music"
    ],
    "price": "£15",
    "url": "https://www.hastingsindependentpress.co.uk/listings/",
@@ -920,7 +952,7 @@
    "verified": true
   },
   {
-   "id": "9a15e59471ef3c55a84bcfc9313b26867b3d3fdd",
+   "id": "c13299de6701b1a3ef698d184b98a6a763f826e7",
    "title": "Sewing for Beginners and Improvers",
    "start": "2026-12-19T10:30:00",
    "end": "2026-12-19T12:30:00",
@@ -1082,7 +1114,7 @@
    "verified": true
   },
   {
-   "id": "c13299de6701b1a3ef698d184b98a6a763f826e7",
+   "id": "4f13331835acd2d3f78b62cd1bd5076fa00652d9",
    "title": "Sewing for Beginners and Improvers",
    "start": "2026-12-19T13:30:00",
    "end": "2026-12-19T15:30:00",
@@ -1436,7 +1468,7 @@
     "electronic",
     "family-festive"
    ],
-   "price": "£16",
+   "price": null,
    "url": "https://www.visit1066country.com/whats-on/moon-riser-all-weather-castle-rave-p3015431",
    "source": "visit1066",
    "recurring": false,
@@ -1550,7 +1582,7 @@
    "categories": [
     "live-music"
    ],
-   "price": "£18.50",
+   "price": null,
    "url": "https://hastingsflyer.com/events/sigue-sigue-sputnik-electronic-at-the-piper/",
    "source": "flyer",
    "recurring": false,
@@ -1793,7 +1825,7 @@
     "family-festive",
     "fun"
    ],
-   "price": "Free",
+   "price": null,
    "url": "https://www.hastingsindependentpress.co.uk/listings/",
    "source": "hip",
    "recurring": false,
@@ -2331,8 +2363,7 @@
    "venue": "Blackbox",
    "area": "Hastings",
    "categories": [
-    "live-music",
-    "family-festive"
+    "live-music"
    ],
    "price": "£19.00",
    "url": "https://hastingsflyer.com/events/slady-all-female-slade-tribute/",
@@ -3605,7 +3636,7 @@
    "verified": true
   },
   {
-   "id": "e8539b3655aaebd06260600231b9f14d8710909f",
+   "id": "01ec358e56cc119df74042e7bcd5692c75505746",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-22T10:30:00",
    "end": "2026-12-22T12:30:00",
@@ -3749,7 +3780,7 @@
    "verified": true
   },
   {
-   "id": "113f1180aef6016df043ece7d14a91ca2fc2ed77",
+   "id": "e8539b3655aaebd06260600231b9f14d8710909f",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-22T11:45:00",
    "end": "2026-12-22T13:45:00",
@@ -4733,7 +4764,7 @@
    "verified": false
   },
   {
-   "id": "d698e1162390af1241e90681449b1b189d60aade",
+   "id": "7b4a1d582d061fea30ccfc14d9065b5e9ed82ca1",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-23T11:00:00",
    "end": "2026-12-23T13:00:00",
@@ -5038,7 +5069,7 @@
    "verified": true
   },
   {
-   "id": "7b4a1d582d061fea30ccfc14d9065b5e9ed82ca1",
+   "id": "6ce61f8f1b17614e13ac25c4a0c6a66620b8597a",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-23T18:00:00",
    "end": "2026-12-23T20:00:00",
@@ -8194,7 +8225,7 @@
    "verified": false
   },
   {
-   "id": "e253f9ece09315516d76dad719d89fca46a7b161",
+   "id": "96dad24d87bef627aaa11ee8cbda542d48db3d67",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-29T10:30:00",
    "end": "2026-12-29T12:30:00",
@@ -8338,7 +8369,7 @@
    "verified": false
   },
   {
-   "id": "e6618de5e4766ce94328e997d848c352bd763e27",
+   "id": "e253f9ece09315516d76dad719d89fca46a7b161",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-29T11:45:00",
    "end": "2026-12-29T13:45:00",
@@ -9255,7 +9286,7 @@
    "verified": false
   },
   {
-   "id": "f552036356816fd5f8e2e13eb52743bd41c25897",
+   "id": "adce1bcb8843be365f5674c4625de6a17330e564",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-30T11:00:00",
    "end": "2026-12-30T13:00:00",
@@ -9544,7 +9575,7 @@
    "verified": false
   },
   {
-   "id": "adce1bcb8843be365f5674c4625de6a17330e564",
+   "id": "6f647f918cf4e5b6b2fd9d77737699dead34f6f9",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-30T18:00:00",
    "end": "2026-12-30T20:00:00",
@@ -11253,8 +11284,8 @@
     "family-festive"
    ],
    "price": "£8",
-   "url": "https://www.eventbrite.com/e/kangbala-new-years-eve-frenchs-tickets-2004555674985",
-   "source": "eventbrite",
+   "url": "https://allevents.in/hastings/kangbala-new-years-eve-frenchs/100002004555674985",
+   "source": "allevents",
    "recurring": false,
    "verified": true
   },
@@ -11618,7 +11649,7 @@
    "verified": false
   },
   {
-   "id": "d45163d4165873ddf11901f5c98e422d51a7fc4e",
+   "id": "d4e0b7c3e29b0216b9dba85cf094c84b8d2b9d7a",
    "title": "Sewing for Beginners and Improvers",
    "start": "2027-01-02T10:30:00",
    "end": "2027-01-02T12:30:00",
@@ -11715,7 +11746,7 @@
    "verified": false
   },
   {
-   "id": "d4e0b7c3e29b0216b9dba85cf094c84b8d2b9d7a",
+   "id": "65d9f31308792d8534a0467d0183fe4da21229ed",
    "title": "Sewing for Beginners and Improvers",
    "start": "2027-01-02T13:30:00",
    "end": "2027-01-02T15:30:00",
@@ -13267,7 +13298,7 @@
    "verified": false
   },
   {
-   "id": "fe6af39780d2fc2d23b58bc88127d96304a75cff",
+   "id": "e12acd19770deb205c4d22dfbadac9b462fed20e",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-05T10:30:00",
    "end": "2027-01-05T12:30:00",
@@ -13411,7 +13442,7 @@
    "verified": true
   },
   {
-   "id": "56c87b9cffb4762a5f9d624019f628ff51227b12",
+   "id": "fe6af39780d2fc2d23b58bc88127d96304a75cff",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-05T11:45:00",
    "end": "2027-01-05T13:45:00",
@@ -14277,7 +14308,7 @@
    "verified": false
   },
   {
-   "id": "7d43cdb2ee2fecd33599e13f482857414892c1cf",
+   "id": "41ba7fe11d8d45a8b1d23c95eff06b28065cac9a",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-06T11:00:00",
    "end": "2027-01-06T13:00:00",
@@ -14581,7 +14612,7 @@
    "verified": true
   },
   {
-   "id": "41ba7fe11d8d45a8b1d23c95eff06b28065cac9a",
+   "id": "528233dd162e3e687ca080bdc9f92ff499ce7316",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-06T18:00:00",
    "end": "2027-01-06T20:00:00",
