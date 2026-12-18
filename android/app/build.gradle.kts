@@ -9,7 +9,7 @@ val repo = System.getenv("GITHUB_REPOSITORY") ?: "Andydavies99/hastings-whats-on
 
 android {
     namespace = "uk.hastings.whatson"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 2 } }
 
     defaultConfig {
         applicationId = "uk.hastings.whatson"
