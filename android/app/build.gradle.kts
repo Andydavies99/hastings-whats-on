@@ -18,6 +18,7 @@ android {
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
         versionName = "1.0.$versionCode"
         buildConfigField("String", "EVENTS_URL", "\"https://raw.githubusercontent.com/$repo/main/data/events.json\"")
+        buildConfigField("String", "RELEASE_URL", "\"https://github.com/$repo/releases/latest\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     signingConfigs {

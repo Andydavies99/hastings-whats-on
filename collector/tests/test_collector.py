@@ -207,6 +207,11 @@ def test_unsafe_links_are_dropped():
     assert ev("x", url="javascript:alert(1)").url is None
 
 
+def test_run_in_a_blurb_is_not_running():
+    assert by_rules(ev("Tiny Tots", description="Run by volunteers, runs weekly.")) != ["running"]
+    assert by_rules(ev("Monday Club", description="A friendly running club.")) == ["running"]
+
+
 def test_category_keys_used_by_rules_exist():
     assert {k for k, _ in categories.RULES} <= set(categories.CATEGORIES)
     assert Path(regulars.PATH).exists()

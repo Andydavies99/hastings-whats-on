@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:18:48Z",
+ "generated_at": "2026-12-18T22:28:34Z",
  "window_start": "2026-12-18",
  "window_end": "2026-12-31",
  "categories": {
@@ -920,7 +920,7 @@
    "verified": true
   },
   {
-   "id": "9a15e59471ef3c55a84bcfc9313b26867b3d3fdd",
+   "id": "c13299de6701b1a3ef698d184b98a6a763f826e7",
    "title": "Sewing for Beginners and Improvers",
    "start": "2026-12-19T10:30:00",
    "end": "2026-12-19T12:30:00",
@@ -1082,7 +1082,7 @@
    "verified": true
   },
   {
-   "id": "c13299de6701b1a3ef698d184b98a6a763f826e7",
+   "id": "4f13331835acd2d3f78b62cd1bd5076fa00652d9",
    "title": "Sewing for Beginners and Improvers",
    "start": "2026-12-19T13:30:00",
    "end": "2026-12-19T15:30:00",
@@ -3691,7 +3691,8 @@
    "venue": "Ark Alexandra Academy (upper school)",
    "area": "Hastings",
    "categories": [
-    "running"
+    "running",
+    "exercise"
    ],
    "price": "£4",
    "url": "https://www.hastings.gov.uk/sport_play/getactive/activehastings_listings/familyfitnesssessions_playsport/",
@@ -4716,7 +4717,7 @@
    "verified": false
   },
   {
-   "id": "7b4a1d582d061fea30ccfc14d9065b5e9ed82ca1",
+   "id": "d698e1162390af1241e90681449b1b189d60aade",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-23T11:00:00",
    "end": "2026-12-23T13:00:00",
@@ -4732,7 +4733,7 @@
    "verified": true
   },
   {
-   "id": "a19144ed76d7389106be7c0c86b78034a77c2861",
+   "id": "b80ccbf35015d8b56b66a4ed4f15aab22f6e8148",
    "title": "Adult Tap Dancing",
    "start": "2026-12-23T11:00:00",
    "end": "2026-12-23T12:00:00",
@@ -5021,7 +5022,7 @@
    "verified": true
   },
   {
-   "id": "6ce61f8f1b17614e13ac25c4a0c6a66620b8597a",
+   "id": "7b4a1d582d061fea30ccfc14d9065b5e9ed82ca1",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-23T18:00:00",
    "end": "2026-12-23T20:00:00",
@@ -5118,7 +5119,7 @@
    "verified": true
   },
   {
-   "id": "b80ccbf35015d8b56b66a4ed4f15aab22f6e8148",
+   "id": "ec27750ba3b2046f6012427314201274a90b89b6",
    "title": "Adult Tap Dancing",
    "start": "2026-12-23T19:00:00",
    "end": "2026-12-23T20:00:00",
@@ -8280,7 +8281,8 @@
    "venue": "Ark Alexandra Academy (upper school)",
    "area": "Hastings",
    "categories": [
-    "running"
+    "running",
+    "exercise"
    ],
    "price": "£4",
    "url": "https://www.hastings.gov.uk/sport_play/getactive/activehastings_listings/familyfitnesssessions_playsport/",
@@ -9238,7 +9240,7 @@
    "verified": false
   },
   {
-   "id": "adce1bcb8843be365f5674c4625de6a17330e564",
+   "id": "f552036356816fd5f8e2e13eb52743bd41c25897",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-30T11:00:00",
    "end": "2026-12-30T13:00:00",
@@ -9254,7 +9256,7 @@
    "verified": false
   },
   {
-   "id": "11c70616e38665f0e88b94decd22aa08e2617f16",
+   "id": "a6818acf5291c88160a8d0d4cee8618414934cfa",
    "title": "Adult Tap Dancing",
    "start": "2026-12-30T11:00:00",
    "end": "2026-12-30T12:00:00",
@@ -9527,7 +9529,7 @@
    "verified": false
   },
   {
-   "id": "6f647f918cf4e5b6b2fd9d77737699dead34f6f9",
+   "id": "adce1bcb8843be365f5674c4625de6a17330e564",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2026-12-30T18:00:00",
    "end": "2026-12-30T20:00:00",
@@ -9623,7 +9625,7 @@
    "verified": false
   },
   {
-   "id": "a6818acf5291c88160a8d0d4cee8618414934cfa",
+   "id": "ebf4e6001f608f48a65e572fac10f65d725bfa59",
    "title": "Adult Tap Dancing",
    "start": "2026-12-30T19:00:00",
    "end": "2026-12-30T20:00:00",
@@ -11601,7 +11603,7 @@
    "verified": false
   },
   {
-   "id": "d45163d4165873ddf11901f5c98e422d51a7fc4e",
+   "id": "d4e0b7c3e29b0216b9dba85cf094c84b8d2b9d7a",
    "title": "Sewing for Beginners and Improvers",
    "start": "2027-01-02T10:30:00",
    "end": "2027-01-02T12:30:00",
@@ -11698,7 +11700,7 @@
    "verified": false
   },
   {
-   "id": "d4e0b7c3e29b0216b9dba85cf094c84b8d2b9d7a",
+   "id": "65d9f31308792d8534a0467d0183fe4da21229ed",
    "title": "Sewing for Beginners and Improvers",
    "start": "2027-01-02T13:30:00",
    "end": "2027-01-02T15:30:00",
@@ -12757,7 +12759,7 @@
    "venue": "Barnaby’s Lounge",
    "area": "Hastings",
    "categories": [
-    "running"
+    "social"
    ],
    "price": "Free",
    "url": "https://hastingsflyer.com/events/play-sharp-esports-video-games-club-at-barnabys-lounge-2/",
@@ -13353,7 +13355,8 @@
    "venue": "Ark Alexandra Academy (upper school)",
    "area": "Hastings",
    "categories": [
-    "running"
+    "running",
+    "exercise"
    ],
    "price": "£4",
    "url": "https://www.hastings.gov.uk/sport_play/getactive/activehastings_listings/familyfitnesssessions_playsport/",
@@ -14260,7 +14263,7 @@
    "verified": false
   },
   {
-   "id": "41ba7fe11d8d45a8b1d23c95eff06b28065cac9a",
+   "id": "7d43cdb2ee2fecd33599e13f482857414892c1cf",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-06T11:00:00",
    "end": "2027-01-06T13:00:00",
@@ -14276,7 +14279,7 @@
    "verified": true
   },
   {
-   "id": "904ade966a4aa600ef750371197e6919472d78d2",
+   "id": "762b830fef0779c831437a4b9800602690b0abca",
    "title": "Adult Tap Dancing",
    "start": "2027-01-06T11:00:00",
    "end": "2027-01-06T12:00:00",
@@ -14564,7 +14567,7 @@
    "verified": true
   },
   {
-   "id": "528233dd162e3e687ca080bdc9f92ff499ce7316",
+   "id": "41ba7fe11d8d45a8b1d23c95eff06b28065cac9a",
    "title": "Adult 'Pay As You Go' art classes with Theresa Caruana",
    "start": "2027-01-06T18:00:00",
    "end": "2027-01-06T20:00:00",
@@ -14644,7 +14647,7 @@
    "verified": true
   },
   {
-   "id": "762b830fef0779c831437a4b9800602690b0abca",
+   "id": "860ac3f3958e518049a2b83a0f909693edbefd65",
    "title": "Adult Tap Dancing",
    "start": "2027-01-06T19:00:00",
    "end": "2027-01-06T20:00:00",

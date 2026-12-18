@@ -47,7 +47,7 @@ import androidx.glance.appwidget.updateAll
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.launch
 
-private val Scheme = darkColorScheme(
+internal val Scheme = darkColorScheme(
     primary = Color(0xFFF2B84B), onPrimary = Color(0xFF12171E),
     background = Color(0xFF12171E), surface = Color(0xFF12171E),
     onBackground = Color(0xFFF1F4F8), onSurface = Color(0xFFF1F4F8), onSurfaceVariant = Color(0xFFA3AEBC),

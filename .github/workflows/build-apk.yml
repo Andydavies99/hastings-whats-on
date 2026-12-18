@@ -37,6 +37,7 @@ jobs:
         with: { name: widget-screenshots, path: android/shots }
 
   release:
+    needs: test-widget # the widget announces each release, so only publish tested ones
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -63,7 +64,7 @@ jobs:
       - name: Publish release
         run: |
           gh release create "v1.0.$GITHUB_RUN_NUMBER" hastings-whats-on.apk \
-            --title "Hastings What's On 1.0.$GITHUB_RUN_NUMBER" \
+            --title "What's On Hastings 1.0.$GITHUB_RUN_NUMBER" \
             --notes "Download hastings-whats-on.apk on your phone and open it to install."
         env:
           GH_TOKEN: ${{ github.token }}

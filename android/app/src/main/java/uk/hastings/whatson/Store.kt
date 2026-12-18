@@ -1,10 +1,13 @@
 package uk.hastings.whatson
 
 import android.content.Context
+import android.util.Log
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -36,6 +39,47 @@ object Settings {
     suspend fun setShowUnverified(context: Context, show: Boolean) {
         context.settings.edit { it[UNVERIFIED] = show }
     }
+}
+
+/** Knows whether GitHub has a newer release than the installed app. */
+object Updates {
+    const val DOWNLOAD_URL = "${BuildConfig.RELEASE_URL}/download/hastings-whats-on.apk"
+    private val LATEST = intPreferencesKey("latest_version")
+
+    /** True while a newer version is out. Installing it turns this off by itself. */
+    fun available(context: Context): Flow<Boolean> =
+        context.settings.data.map { (it[LATEST] ?: 0) > BuildConfig.VERSION_CODE }
+
+    /** Never throws: a failed check must not stop the events arriving. */
+    suspend fun check(context: Context) {
+        try {
+            latest()?.let { save(context, it) }
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w("WhatsOn", "Update check failed", e)
+        }
+    }
+
+    suspend fun save(context: Context, version: Int) {
+        context.settings.edit { it[LATEST] = version }
+    }
+
+    /** releases/latest redirects to .../releases/tag/v1.0.N, and N is that build's version code. */
+    suspend fun latest(): Int? = withContext(Dispatchers.IO) {
+        val connection = URL(BuildConfig.RELEASE_URL).openConnection() as HttpURLConnection
+        try {
+            connection.instanceFollowRedirects = false
+            connection.connectTimeout = 15_000
+            connection.readTimeout = 15_000
+            versionIn(connection.getHeaderField("Location"))
+        } finally {
+            connection.disconnect()
+        }
+    }
+
+    fun versionIn(location: String?): Int? =
+        location?.let { Regex("""/releases/tag/v1\.0\.(\d+)$""").find(it) }?.groupValues?.get(1)?.toIntOrNull()
 }
 
 /** The last good events.json, on disk and in memory. */

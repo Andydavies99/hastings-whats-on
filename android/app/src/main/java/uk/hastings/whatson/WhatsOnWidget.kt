@@ -16,6 +16,7 @@ import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
 import androidx.glance.Image
 import androidx.glance.ImageProvider
+import androidx.glance.LocalContext
 import androidx.glance.action.ActionParameters
 import androidx.glance.action.actionParametersOf
 import androidx.glance.action.actionStartActivity
@@ -52,6 +53,7 @@ import java.time.LocalDate
 private val BRIGHT = ColorProvider(Color(0xFFF1F4F8))
 private val SOFT = ColorProvider(Color(0xFFA3AEBC))
 private val FAINT = ColorProvider(Color(0xFF4A5462))
+private val ACCENT = ColorProvider(Color(0xFFF2B84B))
 private val INK = ColorProvider(Color(0xFF12171E))
 
 private val DAY = stringPreferencesKey("day")
@@ -64,22 +66,34 @@ class WhatsOnWidget : GlanceAppWidget() {
     override suspend fun provideGlance(context: Context, id: GlanceId) {
         FeedStore.load(context)
         val initial = Settings.flow(context).first()
+        val initialUpdate = Updates.available(context).first()
         provideContent {
             // Flows, so a widget that is already on screen picks up new data and filters.
             val feed by FeedStore.feed.collectAsState()
             val filters by Settings.flow(context).collectAsState(initial)
-            Content(feed, filters, currentState<Preferences>().day())
+            val update by Updates.available(context).collectAsState(initialUpdate)
+            Content(feed, filters, currentState<Preferences>().day(), update)
         }
     }
 }
 
 @Composable
-private fun Content(feed: Feed?, filters: Filters, day: LocalDate) {
+private fun Content(feed: Feed?, filters: Filters, day: LocalDate, update: Boolean) {
     val today = LocalDate.now(LONDON)
     Column(
         GlanceModifier.fillMaxSize().background(ImageProvider(R.drawable.widget_bg))
             .padding(horizontal = 12.dp, vertical = 6.dp),
     ) {
+        Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                LocalContext.current.getString(R.string.app_name),
+                GlanceModifier.defaultWeight().padding(start = 4.dp),
+                TextStyle(ACCENT, 15.sp, FontWeight.Bold),
+                maxLines = 1,
+            )
+            Icon(R.drawable.ic_search, "Search events", BRIGHT,
+                GlanceModifier.clickable(actionStartActivity<SearchActivity>()))
+        }
         Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Arrow(R.drawable.ic_prev, "Previous day", -1, day > today)
             Text(
@@ -100,6 +114,15 @@ private fun Content(feed: Feed?, filters: Filters, day: LocalDate) {
                     items(events) { EventRow(it, filters.tagFor(it)) }
                 }
             }
+        }
+        if (update) {
+            Text(
+                "Update available · tap to download",
+                GlanceModifier.fillMaxWidth().padding(horizontal = 4.dp, vertical = 10.dp)
+                    .clickable(openLink(Updates.DOWNLOAD_URL)),
+                TextStyle(ACCENT, 14.sp, FontWeight.Medium),
+                maxLines = 1,
+            )
         }
         Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
             Text(
@@ -138,11 +161,12 @@ private fun Icon(icon: Int, label: String, tint: ColorProvider, modifier: Glance
 private fun Message(text: String) =
     Text(text, GlanceModifier.padding(16.dp), TextStyle(SOFT, 14.sp, textAlign = TextAlign.Center))
 
+private fun openLink(url: String) =
+    actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+
 @Composable
 private fun EventRow(event: Event, category: Category?) {
-    val open = event.url?.let {
-        actionStartActivity(Intent(Intent.ACTION_VIEW, Uri.parse(it)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-    }
+    val open = event.url?.let(::openLink)
     val base = GlanceModifier.fillMaxWidth().padding(horizontal = 4.dp, vertical = 7.dp)
     Row(if (open != null) base.clickable(open) else base, verticalAlignment = Alignment.CenterVertically) {
         Text(
@@ -153,13 +177,8 @@ private fun EventRow(event: Event, category: Category?) {
         )
         Column(GlanceModifier.defaultWeight()) {
             Text(event.title, style = TextStyle(BRIGHT, 14.sp, FontWeight.Medium), maxLines = 2)
-            val details = listOfNotNull(
-                if (event.verified) null else "Unconfirmed", // first, so a long venue cannot cut it off
-                event.venue.ifBlank { null },
-                event.price?.takeIf { it.length <= 12 },
-            )
-            if (details.isNotEmpty()) {
-                Text(details.joinToString(" · "), style = TextStyle(SOFT, 12.sp), maxLines = 1)
+            if (event.details.isNotEmpty()) {
+                Text(event.details, style = TextStyle(SOFT, 12.sp), maxLines = 1)
             }
         }
         if (category != null) {

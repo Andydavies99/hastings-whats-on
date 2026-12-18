@@ -25,6 +25,7 @@ class App : Application() {
 
 class FetchWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result = try {
+        Updates.check(applicationContext)
         FeedStore.download(applicationContext)
         WhatsOnWidget().updateAll(applicationContext)
         Result.success()

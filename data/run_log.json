@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:18:48Z",
+  "generated_at": "2026-12-18T22:28:34Z",
   "sources": {
     "regulars": {
       "status": "ok",
@@ -16,7 +16,7 @@
       "status": "ok",
       "found": 523,
       "kept": 512,
-      "seconds": 10.9
+      "seconds": 11.2
     },
     "flyer": {
       "status": "ok",
@@ -28,19 +28,19 @@
       "status": "ok",
       "found": 31,
       "kept": 31,
-      "seconds": 14.8
+      "seconds": 14.0
     },
     "salt-guide": {
       "status": "ok",
       "found": 28,
       "kept": 26,
-      "seconds": 1.1
+      "seconds": 1.4
     },
     "eventbrite": {
       "status": "ok",
-      "found": 14,
-      "kept": 14,
-      "seconds": 7.6
+      "found": 13,
+      "kept": 13,
+      "seconds": 4.6
     },
     "meetup": {
       "status": "ok",
@@ -52,21 +52,21 @@
       "status": "ok",
       "found": 32,
       "kept": 1,
-      "seconds": 1.1
+      "seconds": 1.9
     },
     "allevents": {
       "status": "ok",
       "found": 34,
       "kept": 34,
-      "seconds": 35.6
+      "seconds": 35.4
     }
   },
   "categorised_by": {
-    "rules": 1016,
+    "rules": 1015,
     "claude": 0,
     "fallback": 56
   },
-  "duplicates_merged": 144,
+  "duplicates_merged": 143,
   "cinema_screenings_dropped": 36,
   "published": 923,
   "per_day": {
@@ -91,20 +91,20 @@
     "2027-01-06": 55
   },
   "per_category": {
-    "exercise": 203,
+    "exercise": 206,
     "live-music": 162,
     "dance": 115,
     "family-festive": 109,
     "art-classes": 71,
     "fun": 68,
     "wellbeing": 54,
-    "social": 51,
+    "social": 52,
     "theatre": 43,
     "making": 42,
     "hills-walking": 39,
     "pub-quiz": 32,
     "electronic": 27,
-    "running": 26,
+    "running": 25,
     "writing": 16,
     "volunteering": 9,
     "comedy": 8,

@@ -1,4 +1,4 @@
-# Hastings What's On
+# What's On Hastings
 
 An Android home-screen widget showing things to do in Hastings & St Leonards for the next 14 days. The event list rebuilds itself every Wednesday.
 
@@ -6,7 +6,9 @@ An Android home-screen widget showing things to do in Hastings & St Leonards for
 
 Open the [latest release](../../releases/latest) on your phone, download `hastings-whats-on.apk` and open it. Android asks once for permission to install from your browser. Then open the app and tap **Add widget**, or long-press the home screen and pick it from Widgets.
 
-Updates install over the top, because every build is signed with the same key.
+Updates install over the top, because every build is signed with the same key. The app checks for a new release once a day, and the widget then shows "Update available". Tap it to download the APK.
+
+The search icon on the widget looks through all 14 days by title, venue or category, including categories hidden in settings.
 
 ## How it works
 
@@ -18,7 +20,7 @@ Once a day            the app downloads events.json and redraws the widget
 - `collector/` gathers, filters, categorises and de-duplicates events. Run it with `python -m collector`.
 - `collector/regulars.yaml` is the hand-kept list of weekly events, pub quizzes included. **Edit this one by hand.**
 - `data/events.json` is the result. `data/run_log.json` shows what each source returned and any errors.
-- `android/` is the app. Pushing a change there builds and publishes a new APK.
+- `android/` is the app. Pushing a change there tests the widget on an emulator and, if that passes, publishes a new APK.
 
 ### Optional: better categories
 

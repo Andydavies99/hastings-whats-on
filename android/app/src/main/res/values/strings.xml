@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Hastings What\'s On</string>
+    <string name="app_name">What\'s On Hastings</string>
+    <string name="search_title">Search What\'s On Hastings</string>
     <string name="widget_description">Things to do in Hastings and St Leonards for the next 14 days</string>
 </resources>

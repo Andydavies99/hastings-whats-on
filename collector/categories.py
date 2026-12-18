@@ -60,7 +60,7 @@ RULES: list[tuple[str, str]] = [
                      r"\btree planting"),
     ("exercise", r"\bpilates\b|\bfitness\b|\bexercise\b|\bkettlebell|\bcircuits\b|\bboot ?camp|\bboxing\b|"
                  r"\bkarate|\bjudo|\btennis\b|\bbadminton|\bfootball\b|\brugby\b|\bswim|\bcycl(e|ing)\b|\bgym\b|"
-                 r"\baerobic|\bbowls\b|\bcricket\b|\bnetball|\bvolleyball|\bmartial arts|\baerial\b|\bhoop\b|\bcombat\b|\bcardio\b|\bmobility\b|\bpole\b(?! position)|\bbaseball|\bhockey|\bski(ing)?\b|\bstretch\b"),
+                 r"\baerobic|\bbowls\b|\bcricket\b|\bnetball|\bvolleyball|\bmartial arts|\baerial\b|\bhoop\b|\bcombat\b|\bcardio\b|\bmobility\b|\bpole\b(?! position)|\bbaseball|\bhockey|\bski(ing)?\b|\bmulti-?sports?\b|\bstretch\b"),
     ("electronic", r"\bdjs?\b|\bclub night|\btechno\b|\bhouse music|\brave\b|\bdrum ?(&|and|n)? ?bass|\bdisco\b|"
                    r"\bnightclub|\bdanceaway"),
     ("family-festive", r"\bsanta\b|\bchristmas\b|\bxmas\b|\bfestive\b|\bgrotto\b|\bcarols?\b|\bpanto(mime)?\b|"
@@ -74,10 +74,13 @@ RULES: list[tuple[str, str]] = [
     ("ideas", r"\btalks?\b|\blecture\b|\bphilosoph|\bpsycholog|\bastrolog|\btarot\b|\bdebate\b|\bdiscussion\b|"
               r"\bhistory\b|\bdeath caf"),
     ("social", r"\bsocial\b|\bmeet ?-?up\b|\bcoffee (morning|club)|\bcommunity (lunch|caf|meal)|\bwarm space|"
-               r"\bboard games?\b|\bbackgammon|\bchess\b|\bnetworking\b|\bsupport group|\byouth club|\bdrop-in\b|\bmen\'?s circle|\bwar ?games?\b|\bopen house\b|\bgames? night|\bchat\b|\bbrunch\b|\bbreakfast\b|\bover[- ]\d0s"),
+               r"\bboard games?\b|\bbackgammon|\bchess\b|\bnetworking\b|\bsupport group|\byouth club|\bdrop-in\b|\bmen\'?s circle|\bwar ?games?\b|\bvideo games?\b|\be-?sports\b|\bopen house\b|\bgames? night|\bchat\b|\bbrunch\b|\bbreakfast\b|\bover[- ]\d0s"),
     ("fun", r"\bkaraoke\b|\bauctions?\b|\bmodel railway|\bbingo\b|\bmarket\b|\bfa[iy]r\b|\btasting\b|\bghost\b|\bcrazy golf"),
 ]
 COMPILED = [(key, re.compile(rx, re.I)) for key, rx in RULES]
+
+# In a blurb "run" usually means organised ("run by", "runs weekly"), so ask for more there.
+RUNNING_BLURB = re.compile(r"\brunners\b|\bparkrun|\bcouch to 5k|\brunning (club|group|session)|\bjog", re.I)
 
 # Film events worth keeping: something happens beyond the film being shown.
 FILM_EXTRA = re.compile(
@@ -128,7 +131,8 @@ def by_rules(e: Event) -> list[str]:
         else:
             hits.insert(0, e.hint)
     if not hits:
-        hits = [key for key, rx in COMPILED if rx.search(e.description)][:1]
+        hits = [key for key, rx in COMPILED
+                if (RUNNING_BLURB if key == "running" else rx).search(e.description)][:1]
     return hits[:2]
 
 

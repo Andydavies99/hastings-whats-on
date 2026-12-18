@@ -98,6 +98,40 @@ class WidgetTest {
         shot("7-all-hidden")
     }
 
+    @Test fun searchOpensFromTheWidget() {
+        runBlocking { Settings.setVisible(app, all, false) } // search looks past the filters
+        openWidget()
+        waitFor("What's On Hastings")
+        device.findObject(By.desc("Search events")).click()
+        val box = device.wait(Until.findObject(By.clazz("android.widget.EditText")), 30_000)
+        assertNotNull("no search box", box)
+        shot("9-search-empty")
+        box.text = " running "
+        val count = FeedStore.feed.value!!.search("running", today).values.sumOf { it.size }
+        assertTrue("no running events to find", count > 1)
+        waitFor("$count events in the next 14 days")
+        device.pressEnter()
+        shot("10-search-running")
+        device.findObject(By.desc("Clear search")).click()
+        device.wait(Until.findObject(By.clazz("android.widget.EditText")), 10_000).text = "zzzz"
+        waitFor("Nothing in the next 14 days matches")
+    }
+
+    @Test fun updateLineShowsOnlyWhenThereIsANewerVersion() {
+        assertNotNull("could not read the latest release", runBlocking { Updates.latest() })
+        val line = By.textContains("Update available")
+        openWidget()
+        // The widget's own check on being added may overwrite the first save, so try again.
+        val shown = (1..6).any {
+            runBlocking { Updates.save(app, BuildConfig.VERSION_CODE + 1) }
+            device.wait(Until.hasObject(line), 5_000) == true
+        }
+        assertTrue("update line never showed", shown)
+        shot("11-update")
+        runBlocking { Updates.save(app, BuildConfig.VERSION_CODE) }
+        assertTrue("update line stayed", device.wait(Until.gone(line), 20_000) == true)
+    }
+
     @Test fun tappingAnEventLeavesForTheBrowser() {
         openWidget()
         val list = device.wait(Until.findObject(By.scrollable(true)), 10_000)

@@ -48,6 +48,31 @@ class FeedTest {
         assertEquals(day.plusDays(13), clampDay(day.plusDays(20), day))
     }
 
+    private fun found(query: String) = feed.search(query, day).values.flatten().map { it.title }
+
+    @Test fun searchFindsTitleVenueAndCategory() {
+        assertEquals(listOf("Late"), found(" Quizzes "))
+        assertEquals(listOf("Early"), found("early theatre"))
+        assertEquals(listOf("Early", "Late", "All day", "Tomorrow"), found("v"))
+        assertEquals(emptyList<String>(), found("arly")) // only from the start of a word
+        assertEquals(emptyList<String>(), found("  "))
+    }
+
+    @Test fun searchCoversTheWidgetsFourteenDays() {
+        assertEquals(emptyList<String>(), feed.search("early", day.plusDays(1)).values.flatten())
+        assertEquals(emptyList<String>(), feed.search("tomorrow", day.minusDays(13)).values.flatten())
+        assertEquals(setOf(day.plusDays(1)), feed.search("tomorrow", day.minusDays(12)).keys)
+    }
+
+    @Test fun searchIgnoresAccentsAndApostrophes() =
+        assertEquals(listOf("noahs", "goat", "cafe"), wordsOf("Noah’s Goat – CAFÉ"))
+
+    @Test fun readsVersionFromReleaseLink() {
+        assertEquals(12, Updates.versionIn("https://github.com/a/b/releases/tag/v1.0.12"))
+        assertNull(Updates.versionIn("https://github.com/a/b/releases"))
+        assertNull(Updates.versionIn(null))
+    }
+
     @Test fun readsTheRealFileAndKnowsEveryCategory() {
         val real = Feed.parse(File("../../data/events.json").readText())
         assertTrue(real.events.size > 50)
