@@ -154,9 +154,9 @@ private fun EventRow(event: Event, category: Category?) {
         Column(GlanceModifier.defaultWeight()) {
             Text(event.title, style = TextStyle(BRIGHT, 14.sp, FontWeight.Medium), maxLines = 2)
             val details = listOfNotNull(
+                if (event.verified) null else "Unconfirmed", // first, so a long venue cannot cut it off
                 event.venue.ifBlank { null },
                 event.price?.takeIf { it.length <= 12 },
-                if (event.verified) null else "unconfirmed",
             )
             if (details.isNotEmpty()) {
                 Text(details.joinToString(" · "), style = TextStyle(SOFT, 12.sp), maxLines = 1)

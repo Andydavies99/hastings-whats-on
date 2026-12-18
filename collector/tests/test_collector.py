@@ -1,4 +1,4 @@
-from datetime import date, time
+from datetime import date, datetime, time
 from pathlib import Path
 
 import pytest
@@ -169,6 +169,18 @@ def test_dedupe():
     assert a.title == "Quiz Night"
     out = dedupe([a, b, c])
     assert len(out) == 2 and next(e for e in out if "pub-quiz" in e.categories).price == "£2"
+
+
+def test_postcode_is_trimmed_from_venue():
+    e = ev("x", venue="Play Sport Fitness Hub - TN34 2AX")
+    tidy(e)
+    assert e.venue == "Play Sport Fitness Hub"
+
+
+def test_implausible_hours_are_dropped():
+    e = ev("Burlesque", "10:00", end=datetime(2026, 12, 20, 4, 0))
+    tidy(e)
+    assert e.at is None and e.end is None
 
 
 def test_two_sessions_from_one_source_stay_apart():

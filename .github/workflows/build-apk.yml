@@ -55,7 +55,7 @@ jobs:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
       - name: Test and build
         working-directory: android
-        run: gradle testReleaseUnitTest assembleRelease
+        run: gradle testDebugUnitTest assembleRelease
       - name: Check the signature
         run: |
           cp android/app/build/outputs/apk/release/app-release.apk hastings-whats-on.apk

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:07:33Z",
+  "generated_at": "2026-12-18T21:18:48Z",
   "sources": {
     "regulars": {
       "status": "ok",
@@ -16,47 +16,43 @@
       "status": "ok",
       "found": 523,
       "kept": 512,
-      "seconds": 20.8
+      "seconds": 10.9
     },
     "flyer": {
       "status": "ok",
       "found": 193,
       "kept": 187,
-      "seconds": 5.3
+      "seconds": 5.1
     },
     "visit1066": {
       "status": "ok",
       "found": 31,
       "kept": 31,
-      "seconds": 13.8
+      "seconds": 14.8
     },
     "salt-guide": {
-      "status": "error",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://saltguide.substack.com/feed",
-      "found": 0,
-      "kept": 0,
-      "reused_from_last_run": 18,
+      "status": "ok",
+      "found": 28,
+      "kept": 26,
       "seconds": 1.1
     },
     "eventbrite": {
-      "status": "error",
-      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.co.uk/d/united-kingdom--hastings/events/",
-      "found": 0,
-      "kept": 0,
-      "reused_from_last_run": 10,
-      "seconds": 1.0
+      "status": "ok",
+      "found": 14,
+      "kept": 14,
+      "seconds": 7.6
     },
     "meetup": {
       "status": "ok",
       "found": 4,
       "kept": 4,
-      "seconds": 5.5
+      "seconds": 5.4
     },
     "skiddle": {
       "status": "ok",
       "found": 32,
       "kept": 1,
-      "seconds": 1.5
+      "seconds": 1.1
     },
     "allevents": {
       "status": "ok",
@@ -66,17 +62,17 @@
     }
   },
   "categorised_by": {
-    "rules": 977,
+    "rules": 1016,
     "claude": 0,
-    "fallback": 55
+    "fallback": 56
   },
-  "duplicates_merged": 128,
+  "duplicates_merged": 144,
   "cinema_screenings_dropped": 36,
-  "published": 926,
+  "published": 923,
   "per_day": {
-    "2026-12-18": 49,
+    "2026-12-18": 47,
     "2026-12-19": 58,
-    "2026-12-20": 44,
+    "2026-12-20": 43,
     "2026-12-21": 62,
     "2026-12-22": 68,
     "2026-12-23": 58,
@@ -99,19 +95,19 @@
     "live-music": 162,
     "dance": 115,
     "family-festive": 109,
-    "art-classes": 72,
+    "art-classes": 71,
     "fun": 68,
     "wellbeing": 54,
     "social": 51,
-    "making": 43,
     "theatre": 43,
+    "making": 42,
     "hills-walking": 39,
-    "pub-quiz": 34,
+    "pub-quiz": 32,
     "electronic": 27,
     "running": 26,
     "writing": 16,
     "volunteering": 9,
-    "comedy": 7,
+    "comedy": 8,
     "ideas": 4,
     "book-clubs": 1
   }

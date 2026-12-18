@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+from datetime import datetime, timedelta
 
 from rapidfuzz import fuzz
 
@@ -18,6 +19,7 @@ VENUE_ALIASES = [
     (r"^the jenny lind( inn)?$", "The Jenny Lind"),
 ]
 DATE_SUFFIX = re.compile(r"\s*[-–]\s*\d{1,2}\s+[A-Z][a-z]+\s+20\d\d\s*$")
+POSTCODE_SUFFIX = re.compile(r"[\s,-]*\bTN\s?\d\d\s*\d[A-Z]{2}\b.*$", re.I)
 AT = re.compile(r"\s+(?:live\s+)?(?:at|@)\s+(?:the\s+)?([^@]+?)\s*$", re.I)
 
 
@@ -33,7 +35,11 @@ def tidy(e: Event) -> None:
             break
     if e.venue and e.venue.isupper() and len(e.venue) > 5:
         e.venue = re.sub(r"[A-Za-z]+(['’][A-Za-z]+)?", lambda m: m[0].capitalize(), e.venue)
+    e.venue = POSTCODE_SUFFIX.sub("", e.venue) or e.venue
     e.title = DATE_SUFFIX.sub("", e.title)
+    # "10am to 4am" is an am/pm slip by the organiser; better no time than a wrong one.
+    if e.at and e.end and e.at.hour < 12 and e.end - datetime.combine(e.day, e.at) > timedelta(hours=14):
+        e.at = e.end = None
     # "Quiz Night at The Pig" with venue "The Pig" -> "Quiz Night"
     m = AT.search(e.title)
     if m and e.venue and m.start() > 3:
