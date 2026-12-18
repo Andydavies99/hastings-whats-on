@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.gradle/
+build/
+local.properties
+*.p12
+*.jks
+*.keystore
+*.apk
+android/.idea/
+android/shots/
+android/result.txt
+signing/

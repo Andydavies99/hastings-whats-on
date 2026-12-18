@@ -1,0 +1,44 @@
+name: Refresh events
+
+on:
+  schedule:
+    - cron: "0 6 * * 3" # Wednesday 06:00 UTC = 06:00 or 07:00 in the UK
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: refresh
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: collector/requirements.txt
+      - run: pip install -r collector/requirements.txt pytest
+      - run: python -m pytest -q collector
+      - name: Collect
+        id: collect
+        run: python -m collector
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Commit
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh events $(date -u +%F)"
+          git pull --rebase
+          git push
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```json'; cat data/run_log.json; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

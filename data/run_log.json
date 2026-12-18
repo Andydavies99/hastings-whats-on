@@ -1,0 +1,114 @@
+{
+  "generated_at": "2026-12-18T21:04:26Z",
+  "sources": {
+    "regulars": {
+      "status": "ok",
+      "found": 44,
+      "kept": 44
+    },
+    "active-hastings": {
+      "status": "ok",
+      "found": 250,
+      "kept": 250,
+      "seconds": 34.4
+    },
+    "hip": {
+      "status": "ok",
+      "found": 523,
+      "kept": 512,
+      "seconds": 10.7
+    },
+    "flyer": {
+      "status": "ok",
+      "found": 193,
+      "kept": 187,
+      "seconds": 5.1
+    },
+    "visit1066": {
+      "status": "ok",
+      "found": 31,
+      "kept": 31,
+      "seconds": 13.5
+    },
+    "salt-guide": {
+      "status": "ok",
+      "found": 28,
+      "kept": 26,
+      "seconds": 1.1
+    },
+    "eventbrite": {
+      "status": "ok",
+      "found": 15,
+      "kept": 15,
+      "seconds": 7.4
+    },
+    "meetup": {
+      "status": "ok",
+      "found": 4,
+      "kept": 4,
+      "seconds": 5.3
+    },
+    "skiddle": {
+      "status": "ok",
+      "found": 32,
+      "kept": 1,
+      "seconds": 1.1
+    },
+    "allevents": {
+      "status": "ok",
+      "found": 34,
+      "kept": 34,
+      "seconds": 35.6
+    }
+  },
+  "categorised_by": {
+    "rules": 1017,
+    "claude": 0,
+    "fallback": 56
+  },
+  "duplicates_merged": 144,
+  "cinema_screenings_dropped": 36,
+  "published": 924,
+  "per_day": {
+    "2026-12-18": 47,
+    "2026-12-19": 58,
+    "2026-12-20": 44,
+    "2026-12-21": 62,
+    "2026-12-22": 68,
+    "2026-12-23": 58,
+    "2026-12-24": 66,
+    "2026-12-26": 5,
+    "2026-12-27": 29,
+    "2026-12-28": 58,
+    "2026-12-29": 64,
+    "2026-12-30": 54,
+    "2026-12-31": 88,
+    "2027-01-01": 8,
+    "2027-01-02": 23,
+    "2027-01-03": 21,
+    "2027-01-04": 56,
+    "2027-01-05": 60,
+    "2027-01-06": 55
+  },
+  "per_category": {
+    "exercise": 203,
+    "live-music": 162,
+    "dance": 115,
+    "family-festive": 109,
+    "art-classes": 72,
+    "fun": 68,
+    "wellbeing": 54,
+    "social": 51,
+    "making": 43,
+    "theatre": 43,
+    "hills-walking": 39,
+    "pub-quiz": 32,
+    "electronic": 27,
+    "running": 26,
+    "writing": 16,
+    "volunteering": 9,
+    "comedy": 8,
+    "ideas": 4,
+    "book-clubs": 1
+  }
+}

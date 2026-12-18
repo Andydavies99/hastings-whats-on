@@ -1,0 +1,254 @@
+# Hand-maintained weekly / recurring events.
+#
+# Fields
+#   name, venue, area, time ("HH:MM"), end, price, categories, url
+#   weekday:   mon..sun, or a list
+#   frequency: weekly (default) | fortnightly (needs `anchor`, any date it ran)
+#              | monthly (needs `nth`: 1..5, or -1 for the last one)
+#   verified:  true only when the venue itself, or a listing dated within about
+#              a month of `checked`, confirms the day and time
+#   checked:   when this entry was last looked at
+#   evidence:  where the details came from, and any doubts
+#   active:    false keeps the entry on file without showing it
+#
+# Unverified entries show in the widget with a "?" and can be hidden in settings.
+
+# ---------------------------------------------------------------- Pub quizzes
+- name: The Seadog Quiz
+  venue: The Seadog
+  area: Town centre
+  weekday: mon
+  time: "20:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://theseadogpub.com/
+  verified: true
+  checked: 2026-12-18
+  evidence: Pub's own website - every Monday 8pm, teams of up to six, £2.
+
+- name: Monday Night Quiz
+  venue: Noah's Goat
+  area: Old Town
+  weekday: mon
+  time: "20:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/events/monday-night-quiz-at-noahs-goat-2/
+  verified: true
+  checked: 2026-12-18
+  evidence: Weekly in the HIP calendar and HIP issue 316; Hastings Flyer lists 21 Dec 2026.
+
+- name: Quiz Night
+  venue: The Stag Inn
+  area: Old Town
+  weekday: mon
+  time: "20:00"
+  end: "22:00"
+  price: "£1"
+  categories: [pub-quiz]
+  url: https://staghastings.co.uk/
+  verified: false
+  checked: 2026-12-18
+  evidence: >-
+    CAMRA South East Sussex entry (undated) says Monday 8-10pm, £1. Other local
+    guides also mention a Monday quiz. No mention found on the pub's home page.
+
+- name: Music Quiz
+  venue: Cinque Ports Arms
+  area: Old Town
+  weekday: tue
+  time: "20:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/events/music-quiz/
+  verified: false
+  checked: 2026-12-18
+  evidence: One dated listing (Tue 29 Sep 2026). Not confirmed as weekly.
+
+- name: Forbidden Fruit Quiz Night
+  venue: The Forbidden Fruit
+  area: St Leonards
+  weekday: wed
+  time: "20:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://www.hastingsindependentpress.co.uk/listings/
+  verified: true
+  checked: 2026-12-18
+  evidence: Weekly in the HIP calendar through Jan 2027 and in HIP issue 316.
+
+- name: Quiz Night
+  venue: Nag's Head
+  area: St Leonards
+  weekday: wed
+  time: "20:00"
+  price: null
+  categories: [pub-quiz]
+  url: https://southeastsussex.camra.org.uk/
+  verified: false
+  checked: 2026-12-18
+  evidence: >-
+    Brief says Wednesdays (CAMRA). A Yelp listing updated Feb 2026 says alternate
+    Mondays instead. Time is a guess. Ring the pub before relying on this one.
+
+- name: Quiz Night
+  venue: The Pig
+  area: Town centre
+  weekday: wed
+  frequency: fortnightly
+  anchor: 2026-12-30
+  time: "20:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/events/quiz-night-at-the-pig-6/
+  verified: true
+  checked: 2026-12-18
+  evidence: Hastings Flyer lists every other Wednesday from 16 Dec 2026 to 24 Mar 2027.
+
+- name: Quiz Night
+  venue: The St Leonard
+  area: St Leonards
+  weekday: wed
+  frequency: fortnightly
+  anchor: 2026-12-23
+  time: "20:00"
+  price: null
+  categories: [pub-quiz]
+  url: https://www.tripadvisor.co.uk/Restaurant_Review-g186274-d7262744-Reviews-The_St_Leonards_Pub-Hastings_East_Sussex_England.html
+  verified: false
+  active: false
+  checked: 2026-12-18
+  evidence: >-
+    A March 2026 review mentions alternate Wednesdays. Which Wednesdays, and the
+    time, are unknown, so it is switched off until someone confirms.
+
+- name: Pub Quiz
+  venue: The Dolphin Inn
+  area: Old Town
+  weekday: thu
+  time: "19:30"
+  price: Free
+  categories: [pub-quiz]
+  url: https://www.useyourlocal.com/pubs/dolphin-inn-hastings-11410/
+  verified: true
+  checked: 2026-12-18
+  evidence: Weekly in the HIP calendar and HIP issue 316, and the pub's UseYourLocal page. Booking advised.
+
+- name: Quiz Night
+  venue: The Bo Peep
+  area: St Leonards
+  weekday: thu
+  time: "19:30"
+  price: null
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/events/quiz-night-at-the-bo-peep/
+  verified: false
+  checked: 2026-12-18
+  evidence: >-
+    Listed for Thu 17 Dec 2026. The pub's site only says quiz nights run
+    "throughout the year", so weekly is not confirmed.
+
+- name: Cactus Quiz
+  venue: Cactus Hound Bar
+  area: St Leonards
+  weekday: thu
+  time: "20:00"
+  price: null
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/venues/
+  verified: false
+  checked: 2026-12-18
+  evidence: Thursday quiz in a June 2025 listing only. Time is a guess.
+
+- name: Pub Quiz
+  venue: Brewing Brothers, The Courtyard
+  area: Town centre
+  weekday: thu
+  time: "19:00"
+  price: "£2"
+  categories: [pub-quiz]
+  url: https://hastingsflyer.com/events/
+  verified: false
+  checked: 2026-12-18
+  evidence: One listing for a "new quiz" on Thu 15 Oct 2026. Not confirmed as weekly.
+
+- name: Pop Quiz with Dave Valentine
+  venue: The Piper
+  area: St Leonards
+  weekday: mon
+  frequency: monthly
+  nth: 1
+  time: "19:30"
+  price: null
+  categories: [pub-quiz]
+  url: https://www.hastingsindependentpress.co.uk/listings/
+  verified: true
+  checked: 2026-12-18
+  evidence: First Monday of each month in the HIP calendar, Sep 2026 to Jan 2027.
+
+# -------------------------------------------------------------------- Running
+- name: Track session, Hastings Athletic Club
+  venue: William Parker track, TN34 2PG
+  area: Hastings
+  weekday: [tue, thu]
+  time: "17:30"
+  end: "19:30"
+  price: 4 free trials
+  categories: [running]
+  url: https://www.hastingsac.co.uk/
+  verified: false
+  checked: 2026-12-18
+  evidence: From the brief. The club website did not respond when checked.
+
+- name: Run, Walk, Talk
+  venue: Alexandra Park bandstand, TN34 2LD
+  area: Hastings
+  weekday: sun
+  time: "10:00"
+  end: "11:00"
+  price: Free
+  categories: [running]
+  url: https://www.hastings.gov.uk/sport_play/getactive/activehastings_listings/runwalktalk
+  verified: false
+  checked: 2026-12-18
+  evidence: Council listing confirms day, time and place, but says to check Hastings Runners' site for which Sundays.
+
+- name: Running Club with Paul McCleery PT
+  venue: Dordrecht Way
+  area: Hastings
+  weekday: mon
+  time: "19:00"
+  end: "20:00"
+  price: "£5"
+  categories: [running]
+  url: https://www.hastings.gov.uk/sport_play/getactive/activehastings_listings/paulmccleery1a
+  verified: true
+  checked: 2026-12-18
+  evidence: Live council listing. Beginners welcome.
+
+- name: Trail Body Smash, Heart and Sole
+  venue: Firehills, Hastings Country Park
+  area: Hastings
+  weekday: mon
+  time: "19:00"
+  end: "20:00"
+  price: null
+  categories: [running]
+  url: https://sites.google.com/site/heartandsolerungroup/home
+  verified: false
+  checked: 2026-12-18
+  evidence: Group's own site (undated). Meeting points are posted on Facebook; head torch needed in winter.
+
+- name: Social run, Heart and Sole
+  venue: Location posted on Facebook
+  area: Hastings
+  weekday: thu
+  time: "19:00"
+  price: null
+  categories: [running]
+  url: https://sites.google.com/site/heartandsolerungroup/home
+  verified: false
+  checked: 2026-12-18
+  evidence: Group's own site (undated). Location posted 24 hours ahead.
+
+# Grass Routes: no current schedule found (its RunTogether page is gone), so no entry.

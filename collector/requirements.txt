@@ -1,0 +1,11 @@
+anthropic==2.23.0
+beautifulsoup4==4.15.0
+icalendar==7.3.3
+lxml==6.2.1
+Protego==0.7.0
+pydantic==2.14.4
+PyYAML==6.0.5
+RapidFuzz==4.0.1
+recurring-ical-events==3.10.3
+requests==2.34.2
+tzdata==2026.6
