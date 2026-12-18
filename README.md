@@ -35,6 +35,8 @@ Keyword rules label most events. The rest are filed under "Fun" unless the repo 
 | Salt Guide | RSS feed |
 | Eventbrite, Meetup, Skiddle, AllEvents | Event data embedded in their Hastings pages |
 
+Eventbrite and Salt Guide answer from a home connection but refused GitHub's servers on 18 December 2026. When a source fails, its earlier events are kept until their dates pass, and `data/run_log.json` records the error. Running `python -m collector` at home and pushing `data/` tops them up.
+
 Not used: **Ents24** builds its page with JavaScript, so there is nothing to read. **1066online** was only ever a cross-check.
 
 The collector names itself, waits at least a second between requests and follows robots.txt, with one exception chosen by the owner: Google's robots.txt blocks crawlers from calendar.google.com, but the HIP calendars there are public subscription feeds, so they are fetched once a week.
