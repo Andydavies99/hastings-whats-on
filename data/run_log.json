@@ -1,114 +1,118 @@
 {
-  "generated_at": "2026-12-18T22:28:34Z",
+  "generated_at": "2026-12-23T13:19:48Z",
   "sources": {
     "regulars": {
       "status": "ok",
-      "found": 44,
-      "kept": 44
+      "found": 48,
+      "kept": 48
     },
     "active-hastings": {
       "status": "ok",
-      "found": 250,
-      "kept": 250,
-      "seconds": 34.3
+      "found": 243,
+      "kept": 243,
+      "seconds": 34.2
     },
     "hip": {
       "status": "ok",
-      "found": 523,
-      "kept": 512,
-      "seconds": 11.2
+      "found": 486,
+      "kept": 475,
+      "seconds": 18.9
     },
     "flyer": {
       "status": "ok",
-      "found": 193,
-      "kept": 187,
-      "seconds": 5.1
+      "found": 132,
+      "kept": 127,
+      "seconds": 4.3
     },
     "visit1066": {
       "status": "ok",
-      "found": 31,
-      "kept": 31,
-      "seconds": 14.0
+      "found": 19,
+      "kept": 19,
+      "seconds": 12.3
     },
     "salt-guide": {
-      "status": "ok",
-      "found": 28,
-      "kept": 26,
-      "seconds": 1.4
+      "status": "error",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://saltguide.substack.com/feed",
+      "found": 0,
+      "kept": 0,
+      "reused_from_last_run": 1,
+      "seconds": 1.0
     },
     "eventbrite": {
-      "status": "ok",
-      "found": 13,
-      "kept": 13,
-      "seconds": 4.6
+      "status": "error",
+      "error": "HTTPError: 405 Client Error: Not Allowed for url: https://www.eventbrite.co.uk/d/united-kingdom--hastings/events/",
+      "found": 0,
+      "kept": 0,
+      "reused_from_last_run": 6,
+      "seconds": 1.0
     },
     "meetup": {
       "status": "ok",
       "found": 4,
       "kept": 4,
-      "seconds": 5.4
+      "seconds": 5.2
     },
     "skiddle": {
-      "status": "ok",
-      "found": 32,
-      "kept": 1,
-      "seconds": 1.9
+      "status": "empty",
+      "found": 0,
+      "kept": 0,
+      "seconds": 1.0
     },
     "allevents": {
       "status": "ok",
       "found": 34,
-      "kept": 34,
+      "kept": 32,
       "seconds": 35.4
     }
   },
   "categorised_by": {
-    "rules": 1015,
+    "rules": 883,
     "claude": 0,
-    "fallback": 56
+    "fallback": 41
   },
-  "duplicates_merged": 143,
-  "cinema_screenings_dropped": 36,
-  "published": 923,
+  "duplicates_merged": 84,
+  "cinema_screenings_dropped": 25,
+  "published": 844,
   "per_day": {
-    "2026-12-18": 47,
-    "2026-12-19": 58,
-    "2026-12-20": 43,
-    "2026-12-21": 62,
-    "2026-12-22": 68,
-    "2026-12-23": 58,
-    "2026-12-24": 66,
+    "2026-12-23": 60,
+    "2026-12-24": 68,
     "2026-12-26": 5,
-    "2026-12-27": 29,
+    "2026-12-27": 30,
     "2026-12-28": 58,
-    "2026-12-29": 64,
-    "2026-12-30": 54,
-    "2026-12-31": 88,
+    "2026-12-29": 65,
+    "2026-12-30": 55,
+    "2026-12-31": 91,
     "2027-01-01": 8,
-    "2027-01-02": 23,
+    "2027-01-02": 25,
     "2027-01-03": 21,
     "2027-01-04": 56,
     "2027-01-05": 60,
-    "2027-01-06": 55
+    "2027-01-06": 55,
+    "2027-01-07": 59,
+    "2027-01-08": 34,
+    "2027-01-09": 21,
+    "2027-01-10": 19,
+    "2027-01-11": 54
   },
   "per_category": {
-    "exercise": 206,
-    "live-music": 162,
-    "dance": 115,
-    "family-festive": 109,
-    "art-classes": 71,
-    "fun": 68,
-    "wellbeing": 54,
-    "social": 52,
-    "theatre": 43,
-    "making": 42,
-    "hills-walking": 39,
+    "exercise": 204,
+    "live-music": 135,
+    "dance": 114,
+    "fun": 64,
+    "family-festive": 62,
+    "art-classes": 62,
+    "wellbeing": 59,
+    "social": 53,
+    "making": 38,
+    "hills-walking": 33,
     "pub-quiz": 32,
-    "electronic": 27,
-    "running": 25,
-    "writing": 16,
-    "volunteering": 9,
-    "comedy": 8,
-    "ideas": 4,
+    "theatre": 26,
+    "running": 24,
+    "writing": 17,
+    "electronic": 14,
+    "volunteering": 10,
+    "ideas": 5,
+    "comedy": 5,
     "book-clubs": 1
   }
 }
